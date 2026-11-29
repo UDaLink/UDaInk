@@ -1,0 +1,75 @@
+{
+  "characterAssetIDs" : [
+    "D4CD89A7-2907-4A38-B3A9-BF67EB6CBDDC",
+    "23E905B0-A5FD-4A05-A6D4-4CF1DC111BCF"
+  ],
+  "createdAt" : "2026-11-29T12:00:00Z",
+  "id" : "71A3A68A-D46A-48E1-975F-7FEE7A210E04",
+  "scene" : "照夜司青川渡口值夜房。雨打瓦檐，桌上摊着一盏尚未点亮的青灯，灯骨里刻着“谢青禾”。裴照坐在对面，指节轻轻敲着铜牌。",
+  "title" : "灯下问名",
+  "transcript" : [
+    {
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "E7712F32-6CE7-482C-9329-B76E047CE108",
+      "kind" : "director",
+      "speakerName" : "导演",
+      "text" : "值夜房里只点了一盏豆油灯。雨声压在屋顶上，青灯没有点，灯骨里的名字却在灯影里若隐若现。裴照把铜牌按在桌沿，谢无咎的手指停在灯罩裂口上。"
+    },
+    {
+      "characterAssetID" : "23E905B0-A5FD-4A05-A6D4-4CF1DC111BCF",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "23B83863-6ED7-43B3-838A-DD37279029D4",
+      "kind" : "character",
+      "speakerName" : "裴照",
+      "text" : "这盏灯，你从哪里拆出来的？"
+    },
+    {
+      "characterAssetID" : "D4CD89A7-2907-4A38-B3A9-BF67EB6CBDDC",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "C11B4587-50D1-44B3-9D07-4CCEF27EC233",
+      "kind" : "character",
+      "speakerName" : "谢无咎",
+      "text" : "义庄。灯骨里有个名字。"
+    },
+    {
+      "characterAssetID" : "23E905B0-A5FD-4A05-A6D4-4CF1DC111BCF",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "A61A6C05-69ED-4DEE-B4E5-F0412C688E62",
+      "kind" : "character",
+      "speakerName" : "裴照",
+      "text" : "我看见了。谢青禾。你认得她，对不对？"
+    },
+    {
+      "characterAssetID" : "D4CD89A7-2907-4A38-B3A9-BF67EB6CBDDC",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "3798064F-0300-4912-87FE-9F4FECC69C82",
+      "kind" : "character",
+      "speakerName" : "谢无咎",
+      "text" : "……我姐。三年前丢的。"
+    },
+    {
+      "characterAssetID" : "23E905B0-A5FD-4A05-A6D4-4CF1DC111BCF",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "D15AC63F-0FCF-42FD-9584-396249B955F8",
+      "kind" : "character",
+      "speakerName" : "裴照",
+      "text" : "那就更不能点。灯一亮，雾就知道你还记得她。"
+    },
+    {
+      "characterAssetID" : "D4CD89A7-2907-4A38-B3A9-BF67EB6CBDDC",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "C59F1541-E6B6-4DA5-9D67-2F8C1A588B19",
+      "kind" : "character",
+      "speakerName" : "谢无咎",
+      "text" : "我记着。"
+    },
+    {
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "F4BAC92A-6F02-4ACE-9D17-5BD4E7F14AE2",
+      "kind" : "director",
+      "speakerName" : "导演",
+      "text" : "裴照敲铜牌的手指停了。窗外的雨忽然密了一阵，灯芯没有点，却轻轻弯了一下。"
+    }
+  ],
+  "updatedAt" : "2026-11-29T12:00:00Z"
+}

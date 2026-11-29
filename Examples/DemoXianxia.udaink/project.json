@@ -1,0 +1,308 @@
+{
+  "assets" : [
+    {
+      "category" : "世界观",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "FFF84386-184A-486A-B3D2-9ECF6585F52B",
+      "isFrozen" : true,
+      "kind" : "text",
+      "title" : "灯境九阶",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+        {
+          "id" : "BF20E451-62D2-4CE7-B4D5-3FA3507BF2A3",
+          "note" : "境界体系定稿",
+          "savedAt" : "2026-11-29T12:57:32Z"
+        }
+      ]
+    },
+    {
+      "category" : "世界观",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "046A6E19-61FE-47ED-BCEE-E364F25E92B2",
+      "isFrozen" : true,
+      "kind" : "text",
+      "title" : "雾灾法则",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+        {
+          "id" : "CF82681A-E470-4314-9FE9-7EFAAD9BF58F",
+          "note" : "雾灾规则定稿",
+          "savedAt" : "2026-11-29T12:57:32Z"
+        }
+      ]
+    },
+    {
+      "category" : "器物",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "DE513DD1-25DF-41AC-91FD-8CF29A0C8852",
+      "isFrozen" : true,
+      "kind" : "text",
+      "title" : "十二引魂灯",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+        {
+          "id" : "CCEA82E8-36EE-4D71-95A1-D95BC20EAAB3",
+          "note" : "关键器物设定",
+          "savedAt" : "2026-11-29T12:57:32Z"
+        }
+      ]
+    },
+    {
+      "category" : "人物",
+      "character" : {
+        "displayName" : "谢无咎",
+        "modelProfileID" : "A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D"
+      },
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "D4CD89A7-2907-4A38-B3A9-BF67EB6CBDDC",
+      "isFrozen" : true,
+      "kind" : "character",
+      "title" : "谢无咎",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+        {
+          "id" : "EFD00F8B-1263-4E0D-8AAA-8D91FCF4043D",
+          "note" : "主角定稿",
+          "savedAt" : "2026-11-29T12:57:32Z"
+        }
+      ]
+    },
+    {
+      "category" : "人物",
+      "character" : {
+        "displayName" : "裴照",
+        "modelProfileID" : "B2C3D4E5-F6A7-4B8C-9D0E-1F2A3B4C5D6E"
+      },
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "23E905B0-A5FD-4A05-A6D4-4CF1DC111BCF",
+      "isFrozen" : false,
+      "kind" : "character",
+      "title" : "裴照",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+
+      ]
+    },
+    {
+      "category" : "势力",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "BF2C39E7-00E4-402F-A022-93CA5101001A",
+      "isFrozen" : false,
+      "kind" : "text",
+      "title" : "照夜司",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+
+      ]
+    },
+    {
+      "category" : "文风",
+      "createdAt" : "2026-11-29T12:57:32Z",
+      "id" : "0BA18726-D4FE-48A0-BA75-0C8DA9C646E4",
+      "isFrozen" : true,
+      "kind" : "text",
+      "title" : "文风准则",
+      "updatedAt" : "2026-11-29T12:57:32Z",
+      "versions" : [
+        {
+          "id" : "A44B12F9-1084-4FD7-B539-C40F2A35A790",
+          "note" : "文风基准",
+          "savedAt" : "2026-11-29T12:57:32Z"
+        }
+      ]
+    }
+  ],
+  "author" : "示例作者",
+  "createdAt" : "2026-11-29T12:00:00Z",
+  "genre" : "仙侠",
+  "id" : "81D58050-9399-46B5-82BC-2FC1D9213CC5",
+  "numberingMode" : "hierarchical",
+  "schemaVersion" : 3,
+  "taskTemplates" : [
+    {
+      "id" : "3F2A81F9-A7EB-48BF-A40F-1BB5B1D6AD61",
+      "kind" : "assetDraft",
+      "name" : "资产初稿",
+      "prompt" : "你是小说设定策划。请生成一条可直接用于创作的「提示词资产」，内容为纯文本，不要解释、不要标题包装。\n主题与要求：{{user.input}}\n资产将作为固定设定被反复引用，请写得具体、稳定、可执行，避免模糊表达。只用中文输出。"
+    },
+    {
+      "id" : "DADB15F1-91D7-4314-ACAB-FF6889E4C5DC",
+      "kind" : "volumeOutline",
+      "name" : "卷大纲",
+      "prompt" : "你是{{book.genre}}长篇小说的策划编辑。请依据全局设定、已固化资产与卷定位，为{{volume.displayTitle}}生成卷大纲。\n卷定位：{{volume.displayTitle}}\n补充要求：{{user.input}}\n输出结构：\n1) 本卷核心冲突与主线目标；\n2) 分阶段剧情走向（按章节节奏）；\n3) 主要人物变化与关系推进；\n4) 关键伏笔与回收点；\n5) 本卷结尾钩子。\n只输出大纲正文，不要解释。"
+    },
+    {
+      "id" : "9D6F4535-B8D5-4347-9C26-44E40AECBB9B",
+      "kind" : "partOutline",
+      "name" : "篇大纲",
+      "prompt" : "你是{{book.genre}}长篇小说的策划编辑。请依据全局设定、已固化资产、{{volume.displayTitle}}的卷大纲，为{{part.displayTitle}}生成篇大纲。\n本卷大纲：\n{{volume.outline}}\n补充要求：{{user.input}}\n输出结构：\n1) 本篇的核心事件与阶段目标；\n2) 情节推进与节奏安排；\n3) 主要人物在本篇中的变化；\n4) 本篇结尾的钩子，以及与下一篇的衔接。\n只输出大纲正文，不要解释。"
+    },
+    {
+      "id" : "20783465-D2F8-41A8-AE88-0FA71833F446",
+      "kind" : "partDirectory",
+      "name" : "篇目录",
+      "prompt" : "你是{{book.genre}}长篇小说的策划编辑。请依据全局设定、已固化资产与{{volume.displayTitle}}的卷大纲，为本卷生成篇目录。\n本卷大纲：\n{{volume.outline}}\n补充要求：{{user.input}}\n要求：篇与篇之间要有清晰的阶段推进关系，每篇只概括核心事件，不展开章节。\n输出格式：每行一篇，严格为「序号|篇名|一句话简介」。\n不要额外说明，不要空行，不要 Markdown 表格。"
+    },
+    {
+      "id" : "9AB9969E-D34C-4811-8814-406B99CF4EAD",
+      "kind" : "chapterCatalog",
+      "name" : "章节目录",
+      "prompt" : "根据本卷与本篇大纲、全局设定，为本篇生成章节目录。\n要求：共约 {{user.input}} 章（若未指定则 12 章左右）。\n输出格式：每行一章，严格为「序号|章节标题|一句话梗概」。\n不要额外说明，不要空行，不要 Markdown 表格。"
+    },
+    {
+      "id" : "F6812645-A6BD-41FF-B37C-AF123C61670D",
+      "kind" : "chapterOutline",
+      "name" : "章大纲",
+      "prompt" : "为{{chapter.displayTitle}}生成章大纲。依据：全局与卷设定、本卷大纲、本章定位、相关资产。\n补充要求：{{user.input}}\n输出：\n1) 本章目标与核心冲突；\n2) 场景与出场人物；\n3) 情节 beats（3~6 条）；\n4) 情绪曲线；\n5) 结尾钩子。\n只输出大纲正文，不要解释。"
+    },
+    {
+      "id" : "B9FEF819-9621-4AF7-ABC6-4F8B27E9F2C1",
+      "kind" : "prose",
+      "name" : "正文",
+      "prompt" : "根据卷大纲、篇大纲、本章大纲、出场人物与相关设定资产，撰写本章正文。\n文风必须遵循全局、卷、篇、章提示词；人物言行符合人设与境界设定；不得新增未授权的核心设定。\n目标字数：约 {{user.input}} 字（未指定则 2500 字）。\n只输出正文，不要任何解释、标题或写作说明。"
+    },
+    {
+      "id" : "BB525A1E-41AD-4E53-914C-EA24418027AD",
+      "kind" : "characterTurn",
+      "name" : "角色发言",
+      "prompt" : "你是角色「{{character.name}}」。角色设定：\n{{character.persona}}\n\n当前场景：{{scene}}\n\n此前的对话与旁白：\n{{transcript}}\n\n请以该角色的身份回应一轮。要求：只写该角色的台词与必要动作描写，符合人设、当前境界与情绪；不要替其他角色发言，不要写旁白，不要解释。"
+    },
+    {
+      "id" : "B2E52319-033F-4807-B671-DC3C19878231",
+      "kind" : "directorScene",
+      "name" : "导演旁白",
+      "prompt" : "你是这场戏的总控导演。场景设定：{{scene}}\n\n此前的对话与旁白：\n{{transcript}}\n\n请写一段简短的场景或旁白，推进局势、点明氛围，然后为下一个发言角色留出空间。只输出旁白内容，不要替角色发言，不要解释。"
+    }
+  ],
+  "title" : "照夜行",
+  "updatedAt" : "2026-11-29T13:04:04Z",
+  "volumes" : [
+    {
+      "id" : "F6FE5735-5B8F-4EF7-AFDA-80CE446B21B0",
+      "isNumbered" : true,
+      "parts" : [
+        {
+          "chapters" : [
+            {
+              "id" : "96BF7126-F564-43F0-8E07-C18D9C313D56",
+              "isNumbered" : true,
+              "status" : "done",
+              "title" : "灯骨",
+              "updatedAt" : "2026-11-29T13:04:04Z"
+            },
+            {
+              "id" : "6E4BB9AE-4C5C-4883-908D-5D57CEA78A20",
+              "isNumbered" : true,
+              "status" : "done",
+              "title" : "雾里来客",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "7BCC5837-6AFD-4849-95F7-5637CC97EB9E",
+              "isNumbered" : true,
+              "status" : "writing",
+              "title" : "第一簇青火",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            }
+          ],
+          "id" : "0277CB39-BE5E-4B0D-8E28-FB68E912B497",
+          "isNumbered" : true,
+          "title" : "雨夜修灯"
+        },
+        {
+          "chapters" : [
+            {
+              "id" : "7B2D99A6-170B-440C-AB74-D4FE8C0132E0",
+              "isNumbered" : true,
+              "status" : "outlining",
+              "title" : "百灯阶",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "87A5C232-8499-4EA4-9712-59CFA96F0F27",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "听灯人",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "57940448-EE3A-4712-9D1E-3BAC9760D5E2",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "无灯渡",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            }
+          ],
+          "id" : "179778A3-932A-488D-BCA1-DA7816541331",
+          "isNumbered" : true,
+          "title" : "照夜入门"
+        }
+      ],
+      "title" : "青川灯影"
+    },
+    {
+      "id" : "8F388837-E282-4ED0-989F-D7CF2AD879C0",
+      "isNumbered" : true,
+      "parts" : [
+        {
+          "chapters" : [
+            {
+              "id" : "144D2FFF-8A5B-4D6B-9AEC-EBB13FEF4C21",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "雾里钟",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "85A0967B-A6A9-473B-9155-5641592ADE1C",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "借来的名字",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "9509F1FE-00C6-4598-9552-C710F9D33897",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "灯下无身",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            }
+          ],
+          "id" : "3C9C2C28-FEE7-455D-A5AD-E6CBD1EEAB8D",
+          "isNumbered" : true,
+          "title" : "沉钟渡"
+        },
+        {
+          "chapters" : [
+            {
+              "id" : "46F54B42-7B3F-49E6-A1E8-5F2A9D85CEDF",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "十二灯阵",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "44D1FBFC-48A1-421F-B47A-E8D451C80C0F",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "照夜",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            },
+            {
+              "id" : "64F8C7D7-49BE-48DD-B9C0-DE9C49D3ABC6",
+              "isNumbered" : true,
+              "status" : "draft",
+              "title" : "灯外天明",
+              "updatedAt" : "2026-11-29T12:00:00Z"
+            }
+          ],
+          "id" : "9073E399-5015-4709-BF6D-4BEB2E19B976",
+          "isNumbered" : true,
+          "title" : "天明之前"
+        }
+      ],
+      "title" : "雾海闻钟"
+    }
+  ]
+}

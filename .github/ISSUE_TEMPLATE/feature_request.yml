@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest an improvement or a new capability.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed idea
+      description: Describe the behavior you want. If it touches prompts, assets or model routing, say which layer.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Prompt assets / freezing
+        - Prompt layering
+        - Model routing / providers
+        - Editors / workbench UI
+        - Rehearsal room
+        - File format / storage
+        - Docs / developer experience
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Project constraints
+      options:
+        - label: This does not require a fixed, non-editable wizard.
+        - label: This keeps `.udaink` projects readable as plain text.
+        - label: This does not require storing API keys in project files.
