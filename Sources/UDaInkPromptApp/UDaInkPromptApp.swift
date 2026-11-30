@@ -39,6 +39,15 @@ struct UDaInkPromptApplication: App {
                 }
                 .keyboardShortcut("s", modifiers: .command)
 
+                Divider()
+
+                Button("导出…") {
+                    NotificationCenter.default.post(name: .udaExportRequested, object: nil)
+                }
+                .keyboardShortcut("e", modifiers: .command)
+
+                Divider()
+
                 Button("立即备份") {
                     NotificationCenter.default.post(name: .udaBackupRequested, object: nil)
                 }

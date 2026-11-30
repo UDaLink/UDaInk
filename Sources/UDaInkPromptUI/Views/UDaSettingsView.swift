@@ -324,7 +324,7 @@ public struct UDaSettingsView: View {
             Text("吾道墨引 · 提示词驱动的 AI 小说工作台")
                 .font(.system(size: 12))
                 .foregroundStyle(.secondary)
-            Text("v1.0.0 · MIT License · 本地优先 · 加密备份")
+            Text("v1.1.0 · MIT License · 本地优先 · 加密备份")
                 .font(.system(size: 10, design: .monospaced))
                 .foregroundStyle(.tertiary)
             Text("提示词资产固化 · 分层提示词 · 多模型并行 · 演绎室")

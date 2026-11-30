@@ -106,6 +106,8 @@ public final class UDaAppState: ObservableObject {
     @Published public var isBackupRunning = false
     @Published public var isRestoreRunning = false
     @Published public var backupNotice: String?
+    @Published public var exportNotice: String?
+    @Published public var exportFolderURL: URL?
 
     public let settingsStore: UDaSettingsStore
     private var autosaveTask: Task<Void, Never>?

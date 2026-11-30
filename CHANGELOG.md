@@ -7,10 +7,25 @@ All notable changes to UDaInkPrompt are documented here. The format follows [Kee
 ### Planned
 
 - Structured realm / power-system editor with consistency checks
-- DOCX, PDF and EPUB export
 - Streaming output in the comparison sheet
 - Automatic context summarization for very long projects
 - Optional paragraph-level provenance and generation history
+
+## [1.1.0] - 2026-11-30
+
+### Added
+
+- Book export from the File menu (`⌘E`) and the workbench toolbar, with Markdown, PDF, DOCX and TXT output from one shared manuscript model.
+- Scope selection for the whole book, current volume, current part or current chapter.
+- Clean manuscript output: cover page, table of contents, volume/part/chapter headings and prose only. Chapter outlines, prompts, assets and rehearsal transcripts are excluded.
+- Empty chapters are skipped without placeholder text; their parent volume and part headings stay in place. The completion notice reports exported and skipped chapter counts.
+- A4 book layout for PDF and DOCX: Songti 12 pt body, Heiti headings, 1.5 line spacing, two-character first-line indent, page numbers, and real page numbers in the PDF TOC. DOCX uses a Word TOC field that updates on open.
+- Batch export to one folder: choose several formats and generate same-name files with different extensions.
+- Export preview with scope-specific file names, chapter counts and overwrite confirmation for existing files.
+
+### Changed
+
+- The application version is unified at `1.1.0` across the app bundle, settings screen and release notes.
 
 ## [1.0.0] - 2026-11-29
 

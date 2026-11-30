@@ -28,6 +28,19 @@ public enum UDaPanels {
         panel.directoryURL = UDaProjectLocations.defaultProjectDirectory()
         return panel.runModal() == .OK ? panel.url : nil
     }
+
+    public static func chooseExportFolder() -> URL? {
+        let panel = NSOpenPanel()
+        panel.title = "选择导出文件夹"
+        panel.prompt = "导出到此文件夹"
+        panel.message = "四种格式会使用同一个文件名，只扩展名不同。"
+        panel.canChooseFiles = false
+        panel.canChooseDirectories = true
+        panel.canCreateDirectories = true
+        panel.allowsMultipleSelection = false
+        panel.directoryURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first
+        return panel.runModal() == .OK ? panel.url : nil
+    }
 }
 
 public struct UDaNewProjectSheet: View {

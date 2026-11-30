@@ -6,4 +6,5 @@ public extension Notification.Name {
     static let udaSaveRequested = Notification.Name("UDaSaveRequested")
     static let udaBackupRequested = Notification.Name("UDaBackupRequested")
     static let udaRestoreRequested = Notification.Name("UDaRestoreRequested")
+    static let udaExportRequested = Notification.Name("UDaExportRequested")
 }

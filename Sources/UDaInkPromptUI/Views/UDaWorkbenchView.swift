@@ -7,6 +7,7 @@ public struct UDaWorkbenchView: View {
     @State private var showingNewProject = false
     @State private var showingRestore = false
     @State private var showingDeleteProject = false
+    @State private var showingExport = false
 
     public init() {}
 
@@ -36,6 +37,9 @@ public struct UDaWorkbenchView: View {
         .sheet(isPresented: $showingRestore) {
             UDaBackupRestoreSheet().environmentObject(app)
         }
+        .sheet(isPresented: $showingExport) {
+            UDaExportSheet().environmentObject(app)
+        }
         .alert("出错了", isPresented: Binding(
             get: { app.errorMessage != nil },
             set: { if !$0 { app.errorMessage = nil } }
@@ -51,6 +55,22 @@ public struct UDaWorkbenchView: View {
             Button("好", role: .cancel) { app.backupNotice = nil }
         } message: {
             Text(app.backupNotice ?? "")
+        }
+        .alert("导出完成", isPresented: Binding(
+            get: { app.exportNotice != nil },
+            set: { if !$0 { app.exportNotice = nil } }
+        )) {
+            if app.exportFolderURL != nil {
+                Button("在 Finder 中显示") {
+                    if let folder = app.exportFolderURL {
+                        NSWorkspace.shared.open(folder)
+                    }
+                    app.exportNotice = nil
+                }
+            }
+            Button("好", role: .cancel) { app.exportNotice = nil }
+        } message: {
+            Text(app.exportNotice ?? "")
         }
         .alert("删除当前项目「\(app.document?.project.title ?? "当前项目")」？", isPresented: $showingDeleteProject) {
             Button("移到废纸篓", role: .destructive) {
@@ -80,6 +100,9 @@ public struct UDaWorkbenchView: View {
         }
         .onReceive(NotificationCenter.default.publisher(for: .udaRestoreRequested)) { _ in
             if app.document != nil { showingRestore = true }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .udaExportRequested)) { _ in
+            if app.document != nil { showingExport = true }
         }
     }
 
@@ -130,6 +153,13 @@ public struct UDaWorkbenchView: View {
 
         ToolbarItemGroup(placement: .primaryAction) {
             if app.document != nil {
+                Button {
+                    showingExport = true
+                } label: {
+                    Label("导出书稿", systemImage: "square.and.arrow.up")
+                }
+                .help("导出书稿 (⌘E)")
+
                 Button {
                     app.saveNow()
                 } label: {

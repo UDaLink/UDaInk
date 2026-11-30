@@ -37,6 +37,7 @@ UDaInkPrompt is built around four principles:
 - **Multi-model parallel generation**: select several models, compare outputs side by side, adopt one into the editor, append or replace.
 - **Rehearsal room**: a director model narrates the scene while each character speaks through their own model; the transcript can be appended to a chapter.
 - **Plain-text `.udaink` package**: JSON metadata + Markdown content. Git-friendly, diffable, readable without the app.
+- **Book export**: File menu `⌘E` or the toolbar opens an export sheet for Markdown, PDF, DOCX and TXT. Choose the whole book, current volume, current part or current chapter; get a clean manuscript with cover, TOC, headings and prose only. Empty chapters are skipped, PDF uses real TOC page numbers, and DOCX uses a Word TOC field that updates on open.
 - **Predictable project folder**: new projects default to `~/Documents/UDaInk`, created automatically; another folder can be chosen, and existing projects are never moved silently.
 - **Controllable recent list**: hover an entry for a × to remove it; “Clear all” asks for confirmation. Both only remove history records, never delete project files.
 - **Optional encrypted backups**: manual or once-at-launch backup to a local sync folder or a generic WebDAV server (Nutstore is a preset). AES-256-GCM with a recovery key exportable as text, `.txt`, QR, or a fixed-recipient email through the system mail client or SMTP.
@@ -131,10 +132,10 @@ UDaInkPrompt/
 
 ## Status and limitations
 
-1.0.0 is the first public release and still an early-stage app for daily writing experiments, not a polished commercial editor. Known gaps:
+1.1.0 is an early-stage app for daily writing experiments, not a polished commercial editor. Known gaps:
 
 - No structured realm editor or automatic continuity checker; consistency relies on frozen prompt assets and your review.
-- No DOCX/PDF/EPUB export, two-way automatic cloud sync, iOS client or App Store signing yet. The app currently offers one-way encrypted backup plus explicit manual restore, not a replacement for full version control or cloud file history.
+- No EPUB export, two-way automatic cloud sync, iOS client or App Store signing yet. The app currently offers one-way encrypted backup plus explicit manual restore, not a replacement for full version control or cloud file history.
 - Streaming exists in the AI layer; the main generation sheet currently uses non-streaming requests for simpler comparison.
 - Very long contexts depend on the chosen model’s window; the app does not yet summarize automatically.
 - WebDAV and SMTP were verified with a local HTTP stub, XML fixtures and MIME tests; a real Nutstore account and a real mailbox were not available in this build environment. First-time setup may need service-specific URL, port or encryption settings. The system-client path uses the macOS default mail app; if no account is configured there, macOS first prompts to add one, and the draft and attachments can only be checked after that.
